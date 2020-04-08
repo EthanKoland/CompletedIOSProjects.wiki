@@ -8,3 +8,4 @@ In this program, I learned how to use SwiftUi to control the interface of the ap
 FGH
 Despite the terrible name for this app, this app turned out fairly well. It is a simple calculator. However, it accomplishes its job to a remarkable degree. I modeled it off of the base apple calculator. This app taught me about how to use the Xcode UI and the basics of coding in swift. My biggest problem with this app was how apple handles its memory storage of numbers. I will admit my method are not the best with a lot of typecasting. Nevertheless, I struggled with small numbers being added to the total that should not be there. I fixed this by implementing a way to remember the amount of digest that should be in the calculation. Then the app would round the answer to the proper values.
 
+Return: https://github.com/EthanKoland/IOSProjects.git
